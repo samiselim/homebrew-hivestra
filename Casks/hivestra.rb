@@ -1,7 +1,7 @@
 cask "hivestra" do
   # Both values are written by scripts/update-cask.sh from a published release. "UNRELEASED" cannot be installed.
-  version "UNRELEASED"
-  sha256 "UNRELEASED"
+  version "4.0.0-rc.6"
+  sha256 "05e895d90da1cf75842a1d06f671b2e5a646b1fcf5ae23841a0b5ea74c77e28c"
 
   url "https://github.com/samiselim/homebrew-hivestra/releases/download/v#{version}/Hivestra-#{version}-arm64.dmg"
   name "Hivestra"
