@@ -2,7 +2,7 @@
 
 Needs a Mac with Apple Silicon and macOS 14 or newer.
 
-> **Not installable yet.** There is no published release of Hivestra, so the cask says `UNRELEASED`. The repository of the app is also private, and Homebrew cannot download from a private release.
+> **Not installable yet.** There is no published release of Hivestra yet, so the cask says `UNRELEASED`.
 
 ## Install
 ```
@@ -27,7 +27,7 @@ brew uninstall --cask hivestra
 Your data stays in `~/Library/Application Support/Hivestra`. With `--zap` it goes to the Trash too. Your workspaces stay where you made them.
 
 ## After each release of Hivestra
-For the owner. Publish the release first ([app repository](https://github.com/samiselim/hivestra), workflow **Release Hivestra**), then, with `gh` signed in:
+For the owner. The disk image has to be published in [hivestra-releases](https://github.com/samiselim/hivestra-releases/releases) first. Then, with `gh` signed in:
 ```
 git switch main && git pull
 git switch -c release/<version>

@@ -4,7 +4,7 @@
 # Changes Casks/hivestra.rb only. Commit, pull request and merge stay with you.
 set -euo pipefail
 
-REPO="samiselim/hivestra"
+REPO="samiselim/hivestra-releases"
 CASK="$(cd "$(dirname "$0")/.." && pwd)/Casks/hivestra.rb"
 
 stop() { echo "Stopped, the cask is unchanged: $*" >&2; exit 1; }
