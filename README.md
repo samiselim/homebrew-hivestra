@@ -1,13 +1,13 @@
-# Homebrew tap of Hivestra
+# Hivestra for Mac
+
+Hivestra is a local-first Mac app for building AI agents and directing their work. This repository holds the Homebrew cask and, under [Releases](https://github.com/samiselim/homebrew-hivestra/releases), the disk images. The source is not public.
 
 Needs a Mac with Apple Silicon and macOS 14 or newer.
 
-> **Not installable yet.** There is no published release of Hivestra yet, so the cask says `UNRELEASED`.
-
 ## Install
 ```
-brew tap samiselim/tap
-brew trust --cask samiselim/tap/hivestra
+brew tap samiselim/hivestra
+brew trust --cask samiselim/hivestra/hivestra
 brew install --cask hivestra
 ```
 Homebrew 6 and newer loads a cask from another tap only after you trust it. Older versions do not know `brew trust`; leave that line out.
@@ -27,7 +27,7 @@ brew uninstall --cask hivestra
 Your data stays in `~/Library/Application Support/Hivestra`. With `--zap` it goes to the Trash too. Your workspaces stay where you made them.
 
 ## After each release of Hivestra
-For the owner. The disk image has to be published in [hivestra-releases](https://github.com/samiselim/hivestra-releases/releases) first. Then, with `gh` signed in:
+For the owner. The disk image has to be published in the [releases of this repository](https://github.com/samiselim/homebrew-hivestra/releases) first. Then, with `gh` signed in:
 ```
 git switch main && git pull
 git switch -c release/<version>

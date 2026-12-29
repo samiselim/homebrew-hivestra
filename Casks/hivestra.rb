@@ -3,10 +3,10 @@ cask "hivestra" do
   version "UNRELEASED"
   sha256 "UNRELEASED"
 
-  url "https://github.com/samiselim/hivestra-releases/releases/download/v#{version}/Hivestra-#{version}-arm64.dmg"
+  url "https://github.com/samiselim/homebrew-hivestra/releases/download/v#{version}/Hivestra-#{version}-arm64.dmg"
   name "Hivestra"
   desc "Local workspace for AI coding agents"
-  homepage "https://github.com/samiselim/hivestra-releases"
+  homepage "https://github.com/samiselim/homebrew-hivestra"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
